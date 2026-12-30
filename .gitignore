@@ -1,0 +1,8 @@
+
+# Local secrets and databases stay out of Git
+.env
+.env.*
+!.env.example
+*.db
+*.sqlite3
+token.txt
